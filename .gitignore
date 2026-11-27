@@ -1,0 +1,6 @@
+# 运行时自动生成的设置与统计数据
+pomodoro_data.json
+
+# Python
+__pycache__/
+*.py[cod]
